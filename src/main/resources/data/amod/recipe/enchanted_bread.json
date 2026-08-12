@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GBG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "B": "minecraft:bread"
+  },
+  "result": {
+    "id": "amod:enchanted_bread"
+  },
+  "show_notification": true
+}

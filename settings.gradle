@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        // Fabric 官方 Maven 仓库（提供 Loom 插件与依赖）
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+// 项目名称，对应最终产物 Poseidon-1.0.0.jar
+rootProject.name = "Poseidon"

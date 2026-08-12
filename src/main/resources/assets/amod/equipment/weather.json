@@ -1,0 +1,20 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "amod:weather",
+        "dyeable": {
+          "color_when_undyed": -15856296
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "amod:weather",
+        "dyeable": {
+          "color_when_undyed": -15856296
+        }
+      }
+    ]
+  }
+}

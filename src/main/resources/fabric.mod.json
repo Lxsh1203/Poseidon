@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "amod",
+  "version": "${version}",
+  "name": "Poseidon",
+  "description": "海神模组 — 穿戴海神套装，掌控海洋之力，成为波塞冬。",
+  "authors": [
+    "Lxsh1203"
+  ],
+  "contact": {
+    "homepage": "https://example.com/",
+    "sources": "https://github.com/Lxsh1203/Poseidon"
+  },
+  "license": "MIT",
+  "icon": "assets/amod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.amod.AMod"
+    ],
+    "client": [
+      "com.example.amod.client.AModClient"
+    ]
+  },
+  "mixins": [
+    "amod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

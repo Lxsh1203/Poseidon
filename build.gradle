@@ -1,0 +1,61 @@
+plugins {
+    // Fabric Loom：Fabric 官方 Gradle 插件，负责反混淆 / 运行 / 打包
+    // 26.2 必须使用 1.17 系列（默认走 Mojang 官方映射，无需 yarn）
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+    id 'java'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    // Loom 已自动配置 Fabric Maven，按需可在此追加其它仓库
+}
+
+dependencies {
+    // Minecraft 26.2
+    // 注意：26.1+ 版本 Minecraft 已不再混淆，故没有 mappings 依赖行
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+
+    // Fabric Loader（模组加载器本体）
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+    // Fabric API（社区维护的版本无关钩子库）
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    filteringCharset "UTF-8"
+    inputs.property "version", project.version
+
+    // 把 fabric.mod.json 中的 ${version} 占位符替换为模组版本号
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    // Minecraft 26.1+ 强制要求 Java 25
+    it.options.release = 25
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+    // 若项目根目录存在 LICENSE 文件则一并打入 jar，否则跳过
+    File license = file("LICENSE")
+    if (license.exists()) {
+        from(license) {
+            rename { "${it}_${project.archives_base_name}" }
+        }
+    }
+}
+task printCp { doLast { configurations.compileClasspath.each { println it } } }

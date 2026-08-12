@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "amod:weather_leggings"
+    },
+    "title": {
+      "translate": "advancements.amod.poseidon_two.title"
+    },
+    "description": {
+      "translate": "advancements.amod.poseidon_two.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    ["unlock"]
+  ]
+}
