@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "poseidon:weather_boots"
+    },
+    "title": {
+      "translate": "advancements.poseidon.poseidon_start.title"
+    },
+    "description": {
+      "translate": "advancements.poseidon.poseidon_start.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    ["unlock"]
+  ]
+}

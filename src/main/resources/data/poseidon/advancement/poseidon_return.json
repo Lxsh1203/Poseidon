@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "poseidon:weather_helmet"
+    },
+    "title": {
+      "translate": "advancements.poseidon.poseidon_return.title"
+    },
+    "description": {
+      "translate": "advancements.poseidon.poseidon_return.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    ["unlock"]
+  ]
+}

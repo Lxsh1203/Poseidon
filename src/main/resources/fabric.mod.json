@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "amod",
+  "id": "poseidon",
   "version": "${version}",
   "name": "Poseidon",
   "description": "海神模组 — 穿戴海神套装，掌控海洋之力，成为波塞冬。",
@@ -12,18 +12,18 @@
     "sources": "https://github.com/Lxsh1203/Poseidon"
   },
   "license": "MIT",
-  "icon": "assets/amod/icon.png",
+  "icon": "assets/poseidon/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.amod.AMod"
+      "com.example.poseidon.PoseidonMod"
     ],
     "client": [
-      "com.example.amod.client.AModClient"
+      "com.example.poseidon.client.PoseidonClient"
     ]
   },
   "mixins": [
-    "amod.mixins.json"
+    "poseidon.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.3",

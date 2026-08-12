@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "poseidon:weather_chestplate"
+    },
+    "title": {
+      "translate": "advancements.poseidon.poseidon_three.title"
+    },
+    "description": {
+      "translate": "advancements.poseidon.poseidon_three.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    ["unlock"]
+  ]
+}

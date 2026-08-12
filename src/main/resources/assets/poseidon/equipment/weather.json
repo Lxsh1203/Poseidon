@@ -1,0 +1,20 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "poseidon:weather",
+        "dyeable": {
+          "color_when_undyed": -15856296
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "poseidon:weather",
+        "dyeable": {
+          "color_when_undyed": -15856296
+        }
+      }
+    ]
+  }
+}

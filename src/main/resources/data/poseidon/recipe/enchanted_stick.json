@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CPW",
+    " B ",
+    " S "
+  ],
+  "key": {
+    "C": "minecraft:carrot",
+    "P": "minecraft:potato",
+    "W": "minecraft:wheat",
+    "B": "minecraft:bone_meal",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "poseidon:enchanted_stick"
+  },
+  "show_notification": true
+}

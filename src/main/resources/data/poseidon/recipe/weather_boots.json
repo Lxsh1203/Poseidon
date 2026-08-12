@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "pattern": [
+    "D D",
+    "N N"
+  ],
+  "key": {
+    "N": "minecraft:nautilus_shell",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "poseidon:weather_boots"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "poseidon:item/weather_boots",
+    "tints": [
+      {
+        "type": "poseidon:weather_tint"
+      }
+    ]
+  }
+}
